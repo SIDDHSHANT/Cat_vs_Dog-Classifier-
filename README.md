@@ -258,9 +258,9 @@ Check the original dataset's Kaggle license/terms before redistributing the data
 
 ## 👤 Author
 
-**Your Name**
+**Siddhartha Singh**
 
-GitHub: `https://github.com/YOUR_USERNAME`
+GitHub: `https://github.com/siddhshant`
 
 ---
 
